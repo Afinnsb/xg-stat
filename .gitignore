@@ -1,0 +1,17 @@
+# OS generated
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific temporary files
+out.txt
+*.log
+
+# If you have large data files that shouldn't be on GitHub, add them here.
+# For now, I'll keep the .json files as they are essential for the app to run on GitHub Pages.

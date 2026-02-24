@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>xG Match Simulator | Süper Lig Savaşları</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="glow-bg"></div>
+    <div id="modalBackdrop" class="modal-backdrop hidden" onclick="closeAllModals()"></div>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <svg viewBox="0 0 160 40" width="160" height="40" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0" y1="0" x2="160" y2="40" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#10b981" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                        <linearGradient id="logoGradFaded" x1="0" y1="0" x2="160" y2="40"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#10b981" stop-opacity="0.6" />
+                            <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.1" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Intertwined graphics: Parallel bars behind text -->
+                    <path d="M 12 34 L 24 6" stroke="url(#logoGradFaded)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M 22 34 L 34 6" stroke="url(#logoGrad)" stroke-width="6" stroke-linecap="round"
+                        opacity="0.4" />
+
+                    <!-- Main Brand Text -->
+                    <text x="22" y="24" font-family="'Outfit', sans-serif" font-size="22" font-weight="900"
+                        fill="url(#logoGrad)" letter-spacing="-0.5">PARALLEL</text>
+
+                    <!-- Sub-brand Text -->
+                    <text x="24" y="34" font-family="'Outfit', sans-serif" font-size="8" font-weight="500"
+                        fill="#f4f4f5" letter-spacing="4" opacity="0.8">FOOTBALL</text>
+                </svg>
+            </div>
+            <div class="header-actions">
+                <select id="leagueSelector" class="league-select">
+                    <option value="all_league_shots.json" selected>Süper Lig</option>
+                    <option value="shots_premier.json">Premier League</option>
+                </select>
+                <button id="runSimBtn" class="primary-btn">Simülasyona Başla</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard-grid">
+                <section id="leagueTableCard" class="leaderboard-section card glass">
+                    <div class="card-header">
+                        <h2>Simüle Lig Tablosu</h2>
+                    </div>
+                    <div class="table-wrapper">
+                        <table id="leagueTable">
+                            <thead>
+                                <tr>
+                                    <th data-col="rank">#</th>
+                                    <th data-col="team">Takım</th>
+                                    <th data-col="played">O</th>
+                                    <th data-col="won">G</th>
+                                    <th data-col="drawn">B</th>
+                                    <th data-col="lost">M</th>
+                                    <th data-col="gf">AG</th>
+                                    <th data-col="ga">YG</th>
+                                    <th data-col="gd">AV</th>
+                                    <th data-col="pts" class="pts">P</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- JS ile dolacak -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section id="topScorerCard" class="top-scorer-section card glass">
+                    <div class="card-header">
+                        <h2>Gol Krallığı</h2>
+                    </div>
+                    <div class="scorer-list" id="topScorerList">
+                        <!-- JS ile dolacak -->
+                    </div>
+                </section>
+
+                <section id="surpriseCard" class="surprise-section card glass">
+                    <div class="card-header">
+                        <h2>En Çok Sapan Maçlar</h2>
+                    </div>
+                    <div class="surprise-list" id="surpriseList">
+                        <!-- JS ile dolacak -->
+                    </div>
+                </section>
+            </div>
+
+            <section id="fixtureWindow" class="fixture-section card glass hidden">
+                <div class="card-header">
+                    <h2 id="teamFixtureTitle">Fikstür</h2>
+                    <button class="close-btn" onclick="toggleFixture(false)">×</button>
+                </div>
+                <div class="fixture-list" id="fixtureList">
+                    <!-- JS ile dolacak -->
+                </div>
+            </section>
+
+            <section id="matchDetailWindow" class="match-detail-section card glass hidden">
+                <div class="card-header">
+                    <div class="match-title-group">
+                        <button class="back-btn" onclick="toggleMatchDetail(false)">←</button>
+                        <h2 id="matchDetailTitle">Maç Detayı</h2>
+                    </div>
+                    <button class="close-btn" onclick="closeAllModals()">×</button>
+                </div>
+                <div class="match-score-banner">
+                    <div id="mdHomeTeam" class="md-team"></div>
+                    <div id="mdScore" class="md-score"></div>
+                    <div id="mdAwayTeam" class="md-team"></div>
+                </div>
+                <div class="shot-list-container">
+                    <h3>Şut Analizi</h3>
+                    <div id="shotList" class="shot-list">
+                        <!-- JS ile dolacak -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Form Table Section -->
+            <section id="formTableSection" class="dashboard-grid card glass"
+                style="margin-top: 2rem; grid-column: 1 / -1;">
+                <div class="card-header">
+                    <h2>Son 5 Maçlık Form Tablosu</h2>
+                </div>
+                <div class="table-wrapper">
+                    <table id="formTable" style="margin-top: 0;">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Takım</th>
+                                <th>O</th>
+                                <th>G</th>
+                                <th>B</th>
+                                <th>M</th>
+                                <th>AG</th>
+                                <th>YG</th>
+                                <th>AV</th>
+                                <th>P</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- JS ile dolacak -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Monte Carlo Section -->
+            <section id="monteCarloSection" class="dashboard-grid card glass"
+                style="margin-top: 2rem; grid-column: 1 / -1;">
+                <div class="card-header" style="justify-content: space-between;">
+                    <h2>Most Probable Lig Tablosu (Monte Carlo)</h2>
+                    <div class="header-actions">
+                        <select id="mcIterationsSelect" class="league-select"
+                            style="min-width: 120px; font-size: 0.9rem;">
+                            <option value="1000">1000x İterasyon</option>
+                            <option value="10000">10.000x İterasyon</option>
+                            <option value="100000">100.000x İterasyon</option>
+                        </select>
+                        <button id="runMonteCarloBtn" class="primary-btn"
+                            style="background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%);">Simüle Et</button>
+                    </div>
+                </div>
+                <p class="text-dim" style="padding: 0 1.5rem 1.5rem 1.5rem; font-size: 0.95rem; line-height: 1.5;">
+                    Bu bölüm, her maçın zar atılarak seçilen sayıda baştan oynatılması ve <b>en çok ortaya çıkan maç
+                        sonucunun (Galibiyet/Beraberlik/Mağlubiyet)</b> o maçın kesin sonucu olarak kabul edilmesiyle
+                    oluşan nihai puan durumudur. İstatistiksel olarak gerçekleşmesi "en muhtemel" gerçekçi tablo budur.
+                </p>
+                <div class="table-wrapper">
+                    <table id="mcLeagueTable">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Takım</th>
+                                <th>O</th>
+                                <th>G</th>
+                                <th>B</th>
+                                <th>M</th>
+                                <th>AG</th>
+                                <th>YG</th>
+                                <th>AV</th>
+                                <th class="pts">P</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- JS ile dolacak -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Monte Carlo Form Table Section -->
+            <section id="mcFormTableSection" class="dashboard-grid card glass"
+                style="margin-top: 2rem; grid-column: 1 / -1;">
+                <div class="card-header">
+                    <h2>Monte Carlo Son 5 Maçlık Form Tablosu</h2>
+                </div>
+                <div class="table-wrapper">
+                    <table id="mcFormTable" style="margin-top: 0;">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Takım</th>
+                                <th>O</th>
+                                <th>G</th>
+                                <th>B</th>
+                                <th>M</th>
+                                <th>AG</th>
+                                <th>YG</th>
+                                <th>AV</th>
+                                <th>P</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- JS ile dolacak -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="simulator.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

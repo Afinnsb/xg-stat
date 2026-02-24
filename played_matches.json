@@ -1,0 +1,2793 @@
+{
+  "league": "Süper Lig",
+  "league_id": 71,
+  "total_played": 199,
+  "matches": [
+    {
+      "match_id": "4842318",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 0,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842322",
+      "home": {
+        "name": "Samsunspor",
+        "score": 2,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842315",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 2,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842321",
+      "home": {
+        "name": "Rizespor",
+        "score": 0,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 3,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842316",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 1,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 4,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842323",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 1,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842327",
+      "home": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842331",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842324",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 0,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 0,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842329",
+      "home": {
+        "name": "Göztepe",
+        "score": 0,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 0,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842328",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 0,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842332",
+      "home": {
+        "name": "Konyaspor",
+        "score": 3,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 0,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842326",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 1,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842325",
+      "home": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842330",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 1,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842336",
+      "home": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 2,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842334",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 3,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842335",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 2,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842341",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 1,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 0,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842337",
+      "home": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 4,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842333",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 2,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842347",
+      "home": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842348",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 2,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 3,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842349",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842343",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 2,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842345",
+      "home": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842346",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 3,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842344",
+      "home": {
+        "name": "Başakşehir",
+        "score": 0,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842342",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 0,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842350",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 1,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842352",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 2,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842355",
+      "home": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842359",
+      "home": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 2,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842351",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842357",
+      "home": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842356",
+      "home": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842353",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 1,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 0,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842354",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 2,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842358",
+      "home": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 0,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842319",
+      "home": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 2,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842317",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 2,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842340",
+      "home": {
+        "name": "Samsunspor",
+        "score": 0,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842364",
+      "home": {
+        "name": "Göztepe",
+        "score": 3,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 0,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842363",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842360",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842368",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 1,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 1,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842361",
+      "home": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842366",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842365",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 1,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842367",
+      "home": {
+        "name": "Samsunspor",
+        "score": 3,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 2,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842362",
+      "home": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842320",
+      "home": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 4,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842369",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 0,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 1,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842371",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 0,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842373",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 2,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 2,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842374",
+      "home": {
+        "name": "Karagümrük",
+        "score": 3,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 4,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842376",
+      "home": {
+        "name": "Konyaspor",
+        "score": 2,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842377",
+      "home": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 2,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842372",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 2,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 0,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842375",
+      "home": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842370",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 3,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842378",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 2,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 5,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842386",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 4,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842380",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 2,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842384",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842379",
+      "home": {
+        "name": "Galatasaray",
+        "score": 1,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 1,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842383",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842382",
+      "home": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 2,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842381",
+      "home": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 0,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842385",
+      "home": {
+        "name": "Samsunspor",
+        "score": 0,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 0,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842394",
+      "home": {
+        "name": "Konyaspor",
+        "score": 2,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 3,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842389",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 1,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 2,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842395",
+      "home": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 2,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842388",
+      "home": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 2,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842393",
+      "home": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 3,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842387",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 0,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842392",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 3,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 2,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842391",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 2,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 1,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842390",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 2,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842338",
+      "home": {
+        "name": "Konyaspor",
+        "score": 0,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842339",
+      "home": {
+        "name": "Rizespor",
+        "score": 0,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 0,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842400",
+      "home": {
+        "name": "Karagümrük",
+        "score": 2,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 2,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842402",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 2,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 0,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842404",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 2,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842396",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 0,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 4,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842397",
+      "home": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842399",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 2,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842401",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 1,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842398",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 0,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 4,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842403",
+      "home": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842406",
+      "home": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842410",
+      "home": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 0,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842409",
+      "home": {
+        "name": "Galatasaray",
+        "score": 0,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 0,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842412",
+      "home": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 3,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842411",
+      "home": {
+        "name": "Kayserispor",
+        "score": 3,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 2,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842407",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 3,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842405",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 0,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 0,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842408",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842413",
+      "home": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842417",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 2,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842416",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 2,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 2,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842422",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 1,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842414",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 3,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842419",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 2,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842418",
+      "home": {
+        "name": "Karagümrük",
+        "score": 2,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 0,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842420",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 0,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842415",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 4,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 2,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842421",
+      "home": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842429",
+      "home": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 3,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842426",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 1,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 1,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842427",
+      "home": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 2,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842428",
+      "home": {
+        "name": "Göztepe",
+        "score": 0,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842423",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 2,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842425",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 1,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842431",
+      "home": {
+        "name": "Rizespor",
+        "score": 2,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 5,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842424",
+      "home": {
+        "name": "Başakşehir",
+        "score": 3,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 4,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842430",
+      "home": {
+        "name": "Konyaspor",
+        "score": 0,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 0,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842437",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 0,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842438",
+      "home": {
+        "name": "Rizespor",
+        "score": 0,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842434",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 1,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 2,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842436",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 3,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842440",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 3,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842432",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 2,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842435",
+      "home": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842433",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 1,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 1,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842439",
+      "home": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842445",
+      "home": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 2,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842444",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 1,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842449",
+      "home": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842442",
+      "home": {
+        "name": "Başakşehir",
+        "score": 1,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 1,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842446",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 3,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842448",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842447",
+      "home": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 2,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842441",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 0,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 0,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842443",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 2,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842454",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 0,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842456",
+      "home": {
+        "name": "Rizespor",
+        "score": 3,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842455",
+      "home": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 0,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842450",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 4,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842452",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 0,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842453",
+      "home": {
+        "name": "Karagümrük",
+        "score": 1,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842457",
+      "home": {
+        "name": "Samsunspor",
+        "score": 0,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 2,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842458",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 3,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 3,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842451",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 4,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 0,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842466",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 2,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842467",
+      "home": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842462",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 0,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 3,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842461",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 1,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 0,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842459",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 0,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842463",
+      "home": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842465",
+      "home": {
+        "name": "Göztepe",
+        "score": 2,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 0,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842460",
+      "home": {
+        "name": "Başakşehir",
+        "score": 5,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 1,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842464",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 4,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 3,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842469",
+      "home": {
+        "name": "Başakşehir",
+        "score": 2,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 1,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842471",
+      "home": {
+        "name": "Galatasaray",
+        "score": 1,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 1,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842474",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 0,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842472",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842475",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 1,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 2,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842468",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 3,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842476",
+      "home": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 1,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842470",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 1,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842473",
+      "home": {
+        "name": "Göztepe",
+        "score": 3,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842485",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 2,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842482",
+      "home": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 3,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842484",
+      "home": {
+        "name": "Samsunspor",
+        "score": 0,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842481",
+      "home": {
+        "name": "Karagümrük",
+        "score": 1,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842480",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 1,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842477",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 2,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842483",
+      "home": {
+        "name": "Rizespor",
+        "score": 1,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842479",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 1,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 1,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842478",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 2,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842487",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 1,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 1,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842493",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 0,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842486",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 1,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 3,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842488",
+      "home": {
+        "name": "Başakşehir",
+        "score": 2,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 2,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842489",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842492",
+      "home": {
+        "name": "Göztepe",
+        "score": 2,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 1,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842491",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 2,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 1,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842490",
+      "home": {
+        "name": "Galatasaray",
+        "score": 4,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842494",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 2,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842499",
+      "home": {
+        "name": "Karagümrük",
+        "score": 1,
+        "id": "2088"
+      },
+      "away": {
+        "name": "Antalyaspor",
+        "score": 0,
+        "id": "1931"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842503",
+      "home": {
+        "name": "Samsunspor",
+        "score": 0,
+        "id": "9750"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "score": 3,
+        "id": "9752"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842496",
+      "home": {
+        "name": "Eyüpspor",
+        "score": 1,
+        "id": "4681"
+      },
+      "away": {
+        "name": "Başakşehir",
+        "score": 2,
+        "id": "1933"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842501",
+      "home": {
+        "name": "Konyaspor",
+        "score": 0,
+        "id": "8622"
+      },
+      "away": {
+        "name": "Göztepe",
+        "score": 0,
+        "id": "1925"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842502",
+      "home": {
+        "name": "Rizespor",
+        "score": 0,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "score": 3,
+        "id": "8637"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842495",
+      "home": {
+        "name": "Beşiktaş",
+        "score": 2,
+        "id": "10188"
+      },
+      "away": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842500",
+      "home": {
+        "name": "Kayserispor",
+        "score": 1,
+        "id": "10182"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 2,
+        "id": "1569"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842497",
+      "home": {
+        "name": "Fenerbahçe",
+        "score": 3,
+        "id": "8695"
+      },
+      "away": {
+        "name": "Gençlerbirliği",
+        "score": 1,
+        "id": "7800"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842498",
+      "home": {
+        "name": "Gaziantep FK",
+        "score": 2,
+        "id": "4081"
+      },
+      "away": {
+        "name": "Kasımpaşa",
+        "score": 1,
+        "id": "4685"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842505",
+      "home": {
+        "name": "Antalyaspor",
+        "score": 3,
+        "id": "1931"
+      },
+      "away": {
+        "name": "Samsunspor",
+        "score": 1,
+        "id": "9750"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842507",
+      "home": {
+        "name": "Galatasaray",
+        "score": 5,
+        "id": "8637"
+      },
+      "away": {
+        "name": "Eyüpspor",
+        "score": 1,
+        "id": "4681"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842508",
+      "home": {
+        "name": "Gençlerbirliği",
+        "score": 2,
+        "id": "7800"
+      },
+      "away": {
+        "name": "Rizespor",
+        "score": 2,
+        "id": "2166"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842504",
+      "home": {
+        "name": "Alanyaspor",
+        "score": 2,
+        "id": "4678"
+      },
+      "away": {
+        "name": "Konyaspor",
+        "score": 1,
+        "id": "8622"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842512",
+      "home": {
+        "name": "Trabzonspor",
+        "score": 2,
+        "id": "9752"
+      },
+      "away": {
+        "name": "Fenerbahçe",
+        "score": 3,
+        "id": "8695"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842511",
+      "home": {
+        "name": "Kocaelispor",
+        "score": 3,
+        "id": "1569"
+      },
+      "away": {
+        "name": "Gaziantep FK",
+        "score": 0,
+        "id": "4081"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842509",
+      "home": {
+        "name": "Göztepe",
+        "score": 0,
+        "id": "1925"
+      },
+      "away": {
+        "name": "Kayserispor",
+        "score": 0,
+        "id": "10182"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842506",
+      "home": {
+        "name": "Başakşehir",
+        "score": 2,
+        "id": "1933"
+      },
+      "away": {
+        "name": "Beşiktaş",
+        "score": 3,
+        "id": "10188"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842510",
+      "home": {
+        "name": "Kasımpaşa",
+        "score": 3,
+        "id": "4685"
+      },
+      "away": {
+        "name": "Karagümrük",
+        "score": 2,
+        "id": "2088"
+      },
+      "round": null
+    },
+    {
+      "match_id": "4842521",
+      "home": {
+        "name": "Rizespor",
+        "score": 2,
+        "id": "2166"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "score": 0,
+        "id": "1569"
+      },
+      "round": null
+    }
+  ]
+}
